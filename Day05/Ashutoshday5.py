@@ -2,7 +2,6 @@ import numpy as np
 import torch
 import matplotlib.pyplot as plt
 
-# written by ashutosh sononey
 # day 5: the day 2 nitrogen -> yield regression, ported to PyTorch.
 # forward and loss stay the same; the hand-written update() is replaced
 # by autograd + optimizer.step().

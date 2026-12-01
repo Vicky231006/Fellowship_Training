@@ -5,7 +5,6 @@ from sklearn.model_selection import train_test_split
 from sklearn.preprocessing import StandardScaler
 import matplotlib.pyplot as plt
 
-# written by ashutosh sononey
 # day 6: a small MLP that reads soil composition and names the soil type.
 # four outputs -> Clay, Sand, Loam, Silt; the highest one wins.
 

@@ -6,7 +6,6 @@ from sklearn.model_selection import train_test_split
 from sklearn.preprocessing import StandardScaler
 import matplotlib.pyplot as plt
 
-# written by ashutosh sononey
 # day 7: make the day 6 soil network steadier with BatchNorm and Dropout.
 # both models train on the same split, so the curves can be compared.
 

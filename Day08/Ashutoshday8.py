@@ -5,7 +5,6 @@ import torch.nn as nn
 from torch.utils.data import Dataset, DataLoader
 import matplotlib.pyplot as plt
 
-# written by ashutosh sononey
 # day 8: feed the day 3 irrigation data to PyTorch one mini-batch at a time.
 # a Dataset knows how to fetch one row; a DataLoader groups rows into batches.
 
